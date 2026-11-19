@@ -1,0 +1,46 @@
+2026-11-17 10:30:30.679 [info] [main] Log level: Info
+2026-11-17 10:30:30.679 [info] [main] Validating found git in: "git"
+2026-11-17 10:30:30.683 [info] [main] Using git "2.25.1" from "git"
+2026-11-17 10:30:30.687 [info] [Model][doInitialScan] Initial repository scan started
+2026-11-17 10:30:30.691 [info] > git rev-parse --show-toplevel [24ms]
+2026-11-17 10:30:30.695 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.699 [info] > git rev-parse --show-toplevel [12ms]
+2026-11-17 10:30:30.703 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.707 [info] > git rev-parse --show-toplevel [19ms]
+2026-11-17 10:30:30.712 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.716 [info] > git rev-parse --show-toplevel [16ms]
+2026-11-17 10:30:30.720 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.724 [info] > git rev-parse --show-toplevel [19ms]
+2026-11-17 10:30:30.727 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.732 [info] > git rev-parse --show-toplevel [82ms]
+2026-11-17 10:30:30.737 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.786 [info] > git rev-parse --show-toplevel [16ms]
+2026-11-17 10:30:30.790 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.824 [info] > git rev-parse --show-toplevel [15ms]
+2026-11-17 10:30:30.827 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.876 [info] > git rev-parse --show-toplevel [23ms]
+2026-11-17 10:30:30.881 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.928 [info] > git rev-parse --show-toplevel [15ms]
+2026-11-17 10:30:30.932 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:30:30.938 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-11-17 10:32:14.292 [info] > git rev-parse --show-toplevel [10ms]
+2026-11-17 10:32:14.293 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:32:15.448 [info] > git rev-parse --show-toplevel [16ms]
+2026-11-17 10:32:15.448 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 10:32:19.048 [info] > git rev-parse --show-toplevel [7ms]
+2026-11-17 10:32:19.048 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-17 11:40:50.369 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/py3.13-exercises-and-project/Engineer a Long-Conversation Context Strategy for a Retail Support Copilot/04-assemble-and-locate/solution/pytest-cache-files-xukke9dp/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/py3.13-exercises-and-project/Engineer a Long-Conversation Context Strategy for a Retail Support Copilot/04-assemble-and-locate/solution/pytest-cache-files-xukke9dp/'
+2026-11-17 12:22:22.844 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/py3.13-exercises-and-project/Configure Claude Code for a Multi-Surface Monorepo Team/04-plan-mode-and-explore-decision-doc/solution/pytest-cache-files-b1zxrayg/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/py3.13-exercises-and-project/Configure Claude Code for a Multi-Surface Monorepo Team/04-plan-mode-and-explore-decision-doc/solution/pytest-cache-files-b1zxrayg/'

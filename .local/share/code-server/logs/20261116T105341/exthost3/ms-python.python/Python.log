@@ -1,0 +1,61 @@
+2026-11-16 10:58:56.714 [info] Telemetry level is off
+2026-11-16 10:58:56.714 [info] Experiments are disabled, only manually opted experiments are active.
+2026-11-16 10:58:56.717 [warning] Dir "/voc/work/.pixi/envs" is not watchable (directory does not exist)
+2026-11-16 10:58:56.720 [info] Starting Environment refresh
+2026-11-16 10:58:56.723 [info] Searching for interpreters in posix paths locator
+2026-11-16 10:58:56.727 [info] Searching for pyenv environments
+2026-11-16 10:58:56.730 [info] Searching for conda environments
+2026-11-16 10:58:56.735 [info] Searching for global virtual environments
+2026-11-16 10:58:56.738 [info] Searching for custom virtual environments
+2026-11-16 10:58:56.741 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-11-16 10:58:56.745 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-11-16 10:58:56.749 [info] Finished searching for custom virtual envs: 10 milliseconds
+2026-11-16 10:58:56.753 [info] pyenv is not installed
+2026-11-16 10:58:56.756 [info] Finished searching for pyenv environments: 11 milliseconds
+2026-11-16 10:58:56.760 [info] > conda info --json
+2026-11-16 10:58:56.764 [info] > hatch env show --json
+2026-11-16 10:58:56.768 [info] cwd: .
+2026-11-16 10:58:56.772 [info] > pyenv which python
+2026-11-16 10:58:56.775 [info] cwd: .
+2026-11-16 10:58:56.779 [info] Finished searching for global virtual envs: 65 milliseconds
+2026-11-16 10:58:56.782 [info] Found: /bin/python --> /bin/python3.10
+2026-11-16 10:58:56.785 [info] Found: /bin/python3 --> /bin/python3.10
+2026-11-16 10:58:56.789 [info] Found: /bin/python3.10 --> /bin/python3.10
+2026-11-16 10:58:56.793 [info] Found: /bin/python3.8 --> /bin/python3.8
+2026-11-16 10:58:56.840 [info] Found: /usr/bin/python --> /usr/bin/python3.10
+2026-11-16 10:58:56.840 [info] Found: /usr/bin/python3 --> /usr/bin/python3.10
+2026-11-16 10:58:56.844 [info] Found: /usr/bin/python3.10 --> /usr/bin/python3.10
+2026-11-16 10:58:56.848 [info] Found: /usr/bin/python3.8 --> /usr/bin/python3.8
+2026-11-16 10:58:56.891 [info] > /bin/python -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-11-16 10:58:56.924 [info] > /bin/python3.8 -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-11-16 10:58:56.935 [info] Finished searching for interpreters in posix paths locator: 362 milliseconds
+2026-11-16 10:58:56.945 [info] Environments refresh paths discovered (event): 373 milliseconds
+2026-11-16 10:58:56.945 [info] Environments refresh paths discovered: 373 milliseconds
+2026-11-16 10:58:57.006 [info] > /usr/bin/python -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-11-16 10:58:57.030 [info] > /usr/bin/python3.8 -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-11-16 10:58:57.086 [info] Environments refresh finished (event): 514 milliseconds
+2026-11-16 10:58:57.094 [info] Environment refresh took 523 milliseconds
+2026-11-16 10:58:57.099 [info] Python interpreter path: /bin/python
+2026-11-16 10:58:58.918 [info] Starting Jedi language server for work.
+2026-11-16 10:59:22.991 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.10.14 (main, Apr  6 2024, 18:45:05) [GCC 9.4.0]',
+  version: {
+    raw: '3.10.14',
+    major: 3,
+    minor: 10,
+    patch: 14,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.10.14 64-bit',
+  detailedDisplayName: 'Python 3.10.14 64-bit',
+  type: undefined
+} /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/installed_check.py /voc/work/py3.10-exercises/requirements.txt
+2026-11-16 10:59:22.992 [info] > /bin/python /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/installed_check.py ./py3.10-exercises/requirements.txt

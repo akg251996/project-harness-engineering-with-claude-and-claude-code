@@ -1,0 +1,21 @@
+2026-11-17 10:30:15.892 [info] 
+
+
+
+
+2026-11-17 10:30:15.892 [info] Extension host agent started.
+2026-11-17 10:30:24.741 [info] [172.16.5.193][c0d11c40][ManagementConnection] New connection established.
+2026-11-17 10:30:27.724 [info] [172.16.5.193][1ea9296b][ExtensionHostConnection] New connection established.
+2026-11-17 10:30:27.747 [info] [172.16.5.193][1ea9296b][ExtensionHostConnection] <72> Launched Extension Host Process.
+2026-11-17 11:22:38.948 [info] [172.16.5.193][1ea9296b][ExtensionHostConnection] The client has reconnected.
+2026-11-17 11:29:28.641 [info] [172.16.5.193][c0d11c40][ManagementConnection] The client has reconnected.
+2026-11-17 12:06:02.615 [info] [172.16.5.193][1ea9296b][ExtensionHostConnection] The client has reconnected.
+2026-11-17 12:06:05.082 [info] [172.16.5.193][c0d11c40][ManagementConnection] The client has reconnected.
+2026-11-17 12:34:20.919 [info] [172.16.5.193][c0d11c40][ManagementConnection] The client has reconnected.
+2026-11-17 13:50:41.488 [info] [172.16.5.193][1ea9296b][ExtensionHostConnection] The client has reconnected.
+2026-11-17 13:50:41.948 [info] [172.16.5.193][c0d11c40][ManagementConnection] The client has reconnected.
+2026-11-17 13:51:26.568 [info] [172.16.5.193][c0d11c40][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-11-17 13:51:26.744 [info] [172.16.5.193][1ea9296b][ExtensionHostConnection] <72> Extension Host Process exited with code: 0, signal: null.
+2026-11-17 14:01:53.840 [info] [172.16.5.193][2bdc768c][ManagementConnection] New connection established.
+2026-11-17 14:01:56.852 [info] [172.16.5.193][7bd5165a][ExtensionHostConnection] New connection established.
+2026-11-17 14:01:56.870 [info] [172.16.5.193][7bd5165a][ExtensionHostConnection] <12381> Launched Extension Host Process.

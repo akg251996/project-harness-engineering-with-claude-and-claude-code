@@ -1,0 +1,3 @@
+.claude/skills/deploy-check/SKILL.md:4:context: fork
+.claude/skills/deploy-check/SKILL.md:29:## Why `context: fork`
+.claude/skills/deploy-check/SKILL.md:33:`context: fork` is a Claude Code product feature operating at the skill-invocation layer. Conceptually it is analogous to the **Branching Reality** pattern — establish a foundational analysis, then branch into isolated explorations whose outputs do not contaminate the parent. Session-level forking (`fork_session`) applies that pattern to a whole session; `context: fork` is the skill-spec equivalent.

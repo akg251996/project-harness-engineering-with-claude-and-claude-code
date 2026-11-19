@@ -1,0 +1,4 @@
+.claude/commands/review.md:4:allowed-tools:
+.claude/commands/review.md:131:- If a finding requires running code or modifying files to verify, ask the author to run a specific check rather than attempting it from the review session. This command's `allowed-tools` are read-only by design.
+.claude/skills/deploy-check/SKILL.md:6:allowed-tools:
+.claude/skills/deploy-check/SKILL.md:83:- It never pushes, deploys, or runs migrations. The `allowed-tools` allowlist is read-only by construction; even if a future maintainer adds `Write` here, the team's `/review` command should catch the change.

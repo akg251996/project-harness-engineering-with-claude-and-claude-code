@@ -1,0 +1,14 @@
+2026-11-18 04:08:37.045 [info] 
+
+
+
+
+2026-11-18 04:08:37.045 [info] Extension host agent started.
+2026-11-18 04:08:43.209 [info] [172.16.4.129][ebca3070][ManagementConnection] New connection established.
+2026-11-18 04:08:46.332 [info] [172.16.4.129][1bbd6e7f][ExtensionHostConnection] New connection established.
+2026-11-18 04:08:46.348 [info] [172.16.4.129][1bbd6e7f][ExtensionHostConnection] <72> Launched Extension Host Process.
+2026-11-18 05:10:32.867 [info] [172.16.4.129][ebca3070][ManagementConnection] The client has reconnected.
+2026-11-18 05:10:32.897 [info] [172.16.4.129][1bbd6e7f][ExtensionHostConnection] The client has reconnected.
+2026-11-18 05:44:05.726 [info] [172.16.4.129][ebca3070][ManagementConnection] The client has reconnected.
+2026-11-18 06:11:59.742 [info] [172.16.4.129][ebca3070][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-11-18 06:11:59.895 [info] [172.16.4.129][1bbd6e7f][ExtensionHostConnection] <72> Extension Host Process exited with code: 0, signal: null.

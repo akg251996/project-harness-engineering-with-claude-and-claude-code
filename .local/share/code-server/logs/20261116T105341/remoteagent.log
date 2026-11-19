@@ -1,0 +1,30 @@
+2026-11-16 10:53:41.457 [info] 
+
+
+
+
+2026-11-16 10:53:41.484 [info] Extension host agent started.
+2026-11-16 10:53:41.505 [info] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-11-16 10:53:41.539 [info] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-11-16 10:53:45.524 [info] [172.16.7.65][60e2a215][ManagementConnection] New connection established.
+2026-11-16 10:53:49.196 [info] [172.16.7.65][b6871f14][ExtensionHostConnection] New connection established.
+2026-11-16 10:53:49.215 [info] [172.16.7.65][b6871f14][ExtensionHostConnection] <75> Launched Extension Host Process.
+2026-11-16 10:57:27.021 [info] [172.16.7.65][60e2a215][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-11-16 10:57:27.107 [info] [172.16.7.65][b6871f14][ExtensionHostConnection] <75> Extension Host Process exited with code: 0, signal: null.
+2026-11-16 10:57:33.677 [info] [172.16.7.65][545f421c][ManagementConnection] New connection established.
+2026-11-16 10:57:36.484 [info] [172.16.7.65][545f421c][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-11-16 10:58:02.385 [info] [172.16.7.65][d6d2daf8][ManagementConnection] New connection established.
+2026-11-16 10:58:08.043 [info] [172.16.7.65][29e41e69][ExtensionHostConnection] New connection established.
+2026-11-16 10:58:08.057 [info] [172.16.7.65][29e41e69][ExtensionHostConnection] <515> Launched Extension Host Process.
+2026-11-16 12:02:08.418 [info] [172.16.7.65][d6d2daf8][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-11-16 12:02:30.290 [info] [172.16.7.65][d6d2daf8][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-11-16 12:02:30.292 [info] [172.16.7.65][d6d2daf8][ManagementConnection] The client has reconnected.
+2026-11-16 12:02:31.984 [info] [172.16.7.65][29e41e69][ExtensionHostConnection] The client has reconnected.
+2026-11-16 12:04:38.696 [info] [172.16.7.65][d6d2daf8][ManagementConnection] The client has reconnected.
+2026-11-16 12:04:38.740 [info] [172.16.7.65][29e41e69][ExtensionHostConnection] The client has reconnected.
+2026-11-16 12:05:56.802 [info] [172.16.7.65][d6d2daf8][ManagementConnection] The client has reconnected.
+2026-11-16 12:05:58.092 [info] [172.16.7.65][29e41e69][ExtensionHostConnection] The client has reconnected.
+2026-11-16 12:07:24.433 [info] [172.16.7.65][d6d2daf8][ManagementConnection] The client has reconnected.
+2026-11-16 12:07:25.582 [info] [172.16.7.65][29e41e69][ExtensionHostConnection] The client has reconnected.
+2026-11-16 12:10:06.667 [info] [172.16.7.65][d6d2daf8][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-11-16 12:10:06.848 [info] [172.16.7.65][29e41e69][ExtensionHostConnection] <515> Extension Host Process exited with code: 0, signal: null.
